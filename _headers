@@ -1,0 +1,12 @@
+# Cloudflare Pages headers (Netlify reads netlify.toml instead)
+/*
+  X-Robots-Tag: noindex, nofollow
+
+/*.mp4
+  Cache-Control: public, max-age=2592000, immutable
+
+/img/*
+  Cache-Control: public, max-age=2592000, immutable
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
